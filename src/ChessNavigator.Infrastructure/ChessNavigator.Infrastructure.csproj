@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ChessNavigator.Core/ChessNavigator.Core.csproj" />
+    <PackageReference Include="Gera.Chess" Version="1.2.0" />
+  </ItemGroup>
+</Project>

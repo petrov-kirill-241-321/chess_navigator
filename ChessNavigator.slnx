@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/ChessNavigator.Core/ChessNavigator.Core.csproj" />
+  <Project Path="src/ChessNavigator.Infrastructure/ChessNavigator.Infrastructure.csproj" />
+  <Project Path="src/ChessNavigator.Cli/ChessNavigator.Cli.csproj" />
+  <Project Path="src/ChessNavigator.Wpf/ChessNavigator.Wpf.csproj" />
+  <Project Path="tests/ChessNavigator.Tests/ChessNavigator.Tests.csproj" />
+</Solution>

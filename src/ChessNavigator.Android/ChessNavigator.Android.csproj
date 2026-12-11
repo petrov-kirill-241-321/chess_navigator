@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-android</TargetFramework>
+    <SupportedOSPlatformVersion>24</SupportedOSPlatformVersion>
+    <ApplicationId>org.chessnavigator.app</ApplicationId>
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    <AndroidPackageFormats>apk</AndroidPackageFormats>
+    <RuntimeIdentifiers>android-arm64;android-x64</RuntimeIdentifiers>
+    <RunAOTCompilation>false</RunAOTCompilation>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ChessNavigator.Core/ChessNavigator.Core.csproj" />
+    <ProjectReference Include="../ChessNavigator.Infrastructure/ChessNavigator.Infrastructure.csproj" />
+    <AndroidAsset Include="../../samples/fischer_spassky_1972_game6.pgn;../../samples/gukesh_sindarov_2026.pgn"
+                  Link="featured/%(Filename)%(Extension)" />
+    <AndroidAsset Include="../../THIRD_PARTY_NOTICES.md" Link="THIRD_PARTY_NOTICES.md" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+[Event "Broken"]
+[Result "1-0"]
+
+1. NotASan 1-0
+
+[White "Корректная запись после ошибки"]
+[Result "*"]
+
+1. e4 *
